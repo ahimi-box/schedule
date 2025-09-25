@@ -1,0 +1,57 @@
+/* // 当月以外の日（月カレンダーに一緒に表示される前後の月） */
+.fc-day-other {
+  .fc-daygrid-day-top, .fc-scrollgrid-sync-inner .fc-col-header-cell-cushion, .fc-list-day-cushion {
+    color: grey;
+  }
+}
+/* // 土曜日 */
+.fc-day-sat {
+  .fc-daygrid-day-top, .fc-scrollgrid-sync-inner .fc-col-header-cell-cushion, .fc-list-day-cushion {
+    color: blue;
+  }
+}
+
+/* // 日曜日 */
+.fc-day-sun {
+  .fc-daygrid-day-top, .fc-scrollgrid-sync-inner .fc-col-header-cell-cushion, .fc-list-day-cushion {
+    color: red;
+  }
+}
+
+/* 日付 */
+.fc-day-sun .fc-scrollgrid-sync-inner .fc-daygrid-day-number {
+  color: red;
+}
+.fc-day-sat .fc-scrollgrid-sync-inner .fc-daygrid-day-number {
+  color: blue;
+}
+
+/* カレンダーの文字を黒に */
+.fc-col-header-cell-cushion,
+.fc-daygrid-day-number,
+.fc-daygrid-day-top{
+  color: #333;
+}
+.fc-day-sat {
+  background-color: #cce3f6;
+}
+.fc-day-sun {
+  background-color: #f4d0df;
+}
+
+.body-container {
+  margin-top: 70px;
+}
+
+/* フラッシュ */
+.success {
+  position: fixed;
+  top: 5%;
+  left: 20%;
+  z-index: 50;
+}
+
+/* 祝日クリック無効 */
+.holiday {
+  pointer-events: none;
+}
